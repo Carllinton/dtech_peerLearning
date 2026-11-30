@@ -7,4 +7,10 @@ sed -i "s/<VirtualHost \*:80>/<VirtualHost *:${port}>/" /etc/apache2/sites-avail
 a2dismod mpm_event mpm_worker
 a2enmod mpm_prefork
 apache2ctl configtest
+# Recover only when the operator has supplied a temporary password.
+if [ -n "${DTECH_ADMIN_RESET_PASSWORD:-}" ]; then
+  php /var/www/html/deploy/reset-admin.php
+else
+  echo 'Administrator recovery variable is empty or unset.'
+fi
 exec apache2-foreground
