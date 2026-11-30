@@ -16,3 +16,9 @@ echo 'DTech schema verified.'
 if [ -n "${DTECH_ADMIN_PASSWORD:-}" ]; then
   php /var/www/html/deploy/create-admin.php
 fi
+
+if [ -n "${DTECH_ADMIN_RESET_PASSWORD:-}" ]; then
+  php /var/www/html/deploy/reset-admin.php
+else
+  echo 'Administrator recovery not requested.'
+fi
