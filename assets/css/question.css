@@ -1,0 +1,18 @@
+#answers {
+    scroll-margin-top:1rem;
+}
+
+#main>article:first-of-type {
+    border-top:5px solid #837ac1
+}
+
+[data-answer-list] .global-content-card:has([data-verified]:not([hidden])) {
+    border-left:5px solid #d5af23
+}
+
+[data-votes] {
+    padding:.3rem .7rem;
+    border-radius:2rem;
+    background:var(--board-pill);
+    font-weight:650
+}

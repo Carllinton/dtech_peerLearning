@@ -1,0 +1,176 @@
+.login-page-panel {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    border-radius:1.5rem;
+    overflow:hidden;
+    background:white;
+    box-shadow:var(--shadow-pop);
+}
+
+.login-brand-panel,.login-account-form {
+    padding:clamp(1.5rem,5vw,4rem);
+    display:flex;
+    flex-direction:column;
+}
+
+.login-brand-panel {
+    background:var(--color-navy);
+    color:white;
+    justify-content:space-between;
+    gap:3rem;
+}
+
+.login-brand-name {
+    display:flex;
+    align-items:center;
+    gap:.8rem;
+}
+
+.login-brand-intro h1 {
+    font-size:clamp(2.2rem,5vw,4rem);
+    color:white;
+    line-height:1.05;
+    margin:.75rem 0;
+}
+
+.login-book-mark {
+    color:var(--color-amber);
+}
+
+.login-book-mark svg {
+    width:3rem;
+    height:3rem;
+}
+
+.login-account-form {
+    gap:1.3rem;
+}
+
+.login-account-form h2 {
+    font-size:2rem;
+}
+
+.login-account-form p {
+    color:var(--color-ink-muted);
+}
+
+@media(max-width:680px) {
+    .login-page-panel {
+        grid-template-columns:1fr;
+    }
+    .login-brand-panel {
+        gap:1rem;
+    }
+    .login-brand-panel>p,.login-book-mark {
+        display:none;
+    }
+}
+
+.login-page-panel {
+    border:1px solid var(--board-line)
+}
+
+.login-brand-panel {
+    background:radial-gradient(circle at 5% 30%,#aba4ef 0,transparent 58%),#d9d4fa;
+    color:#272151
+}
+
+.login-brand-intro h1,.login-brand-name {
+    color:var(--color-navy)
+}
+
+.login-book-mark {
+    height:5.4rem;
+    position:relative;
+    display:flex;
+    align-items:end;
+    gap:.25rem
+}
+
+.login-book-mark i {
+    width:2rem;
+    height:1.8rem;
+    border-radius:.45rem .45rem .1rem .1rem;
+    background:#eeedfc
+}
+
+.login-book-mark i:nth-child(2) {
+    height:2.8rem;
+    background:#ffdc44
+}
+
+.login-book-mark i:nth-child(3) {
+    height:1.4rem;
+    background:#efb899
+}
+
+.login-book-mark svg {
+    position:absolute;
+    left:2.5rem;
+    top:0;
+    width:1.5rem;
+    height:2.3rem;
+    color:var(--color-navy)
+}
+
+.login-account-form {
+    justify-content:center
+}
+
+.login-account-form button {
+    width:100%
+}
+
+@media(max-width:680px) {
+    .login-book-mark {
+        display:none
+    }
+}
+
+.login-brand-panel {
+    background:#dceeff;
+    color:#273748
+}
+
+.login-brand-intro h1 {
+    color:#171e2a;
+    letter-spacing:-.06em
+}
+
+.login-book-mark {
+    width:3.7rem;
+    height:3.7rem;
+    align-items:center;
+    justify-content:center;
+    background:white;
+    border-radius:40% 40% 40% 8%
+}
+
+.login-book-mark i {
+    display:none
+}
+
+.login-book-mark svg {
+    position:static;
+    color:var(--color-navy);
+    width:2rem;
+    height:2rem
+}
+
+.login-page-panel {
+    box-shadow:none;
+    border-radius:1rem
+}
+
+.global-page-main:has(.login-page-panel) {
+    display: grid;
+    align-content: center;
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+.login-page-panel {
+    width: 100%;
+    max-width: 64rem;
+    justify-self: center;
+}

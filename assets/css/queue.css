@@ -1,0 +1,31 @@
+.global-content-card:has([data-verified]:not([hidden])) {
+    border-color:var(--color-amber);
+}
+
+[data-queue-list] {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));
+    gap:1rem;
+    margin-top:1.3rem
+}
+
+[data-queue-list] article {
+    margin:0;
+    align-content:start;
+    border-top:4px solid #a69ddc
+}
+
+[data-queue-list] {
+    display:block;
+    background:white;
+    border-radius:.85rem
+}
+
+[data-queue-list] article {
+    border:1px solid var(--board-line);
+    border-radius:0
+}
+
+[data-queue-list] article+article {
+    border-top:0
+}

@@ -1,0 +1,202 @@
+.leaderboard-filter-form div {
+    display:flex;
+    gap:.5rem;
+    align-items:center
+}
+
+.leaderboard-board-layout {
+    display:grid;
+    grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+    gap:1rem;
+    margin:1.8rem 0
+}
+
+.leaderboard-podium-panel,.leaderboard-ranking-panel {
+    padding:clamp(1rem,2.5vw,2rem);
+    border-radius:1.2rem;
+    min-width:0
+}
+
+.leaderboard-podium-panel {
+    background:radial-gradient(ellipse at 50% 105%,#5252cd 0,transparent 72%),#101074;
+    color:white;
+    display:flex;
+    flex-direction:column
+}
+
+.leaderboard-podium-panel h2 {
+    color:white
+}
+
+.leaderboard-podium-steps {
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    gap:.4rem;
+    flex:1;
+    padding-top:2.5rem
+}
+
+.leaderboard-podium-place {
+    flex:1;
+    min-width:0;
+    text-align:center;
+    display:grid;
+    gap:.7rem
+}
+
+.leaderboard-podium-place:first-child {
+    order:2
+}
+
+.leaderboard-podium-place:nth-child(2) {
+    order:1
+}
+
+.leaderboard-podium-place:nth-child(3) {
+    order:3
+}
+
+.leaderboard-podium-place .global-author-group {
+    flex-direction:column;
+    min-width:0;
+    gap:.5rem;
+    overflow-wrap:anywhere
+}
+
+.leaderboard-podium-place .global-avatar-frame {
+    width:clamp(2.7rem,5vw,4rem);
+    font-size:1.15rem
+}
+
+.leaderboard-podium-place .global-rank-badge {
+    display:block;
+    width:fit-content;
+    margin:.3rem auto 0;
+    border-radius:1rem;
+    padding:.15rem .45rem;
+    background:white;
+    color:var(--color-navy)
+}
+
+.leaderboard-podium-score {
+    color:var(--color-amber);
+    font-variant-numeric:tabular-nums
+}
+
+.leaderboard-podium-block {
+    background:#ffdc46;
+    color:#302500;
+    border-radius:.85rem .85rem .2rem .2rem;
+    min-height:7.5rem;
+    display:grid;
+    place-items:center;
+    font-weight:800;
+    font-size:2rem
+}
+
+.leaderboard-podium-place:nth-child(2) .leaderboard-podium-block {
+    min-height:5.5rem;
+    background:#dedff3;
+    color:#2c2950
+}
+
+.leaderboard-podium-place:nth-child(3) .leaderboard-podium-block {
+    min-height:4rem;
+    background:#edb397;
+    color:#4f291b
+}
+
+.leaderboard-ranking-panel {
+    border:1px solid var(--color-border);
+    background:white
+}
+
+.leaderboard-ranking-list {
+    padding:0;
+    list-style:none
+}
+
+.leaderboard-standing-row {
+    display:grid;
+    grid-template-columns:2.2rem minmax(0,1fr) auto;
+    align-items:center;
+    gap:.5rem;
+    padding:.7rem .3rem;
+    border-bottom:1px solid var(--color-border)
+}
+
+.leaderboard-standing-row.is-selected {
+    background:var(--color-periwinkle)
+}
+
+.leaderboard-standing-row .global-author-group {
+    overflow-wrap:anywhere
+}
+
+.leaderboard-place-number,.leaderboard-score-value {
+    font-variant-numeric:tabular-nums;
+    font-weight:700;
+    color:var(--color-navy)
+}
+
+.leaderboard-viewer-label {
+    margin-left:.4rem;
+    color:var(--color-navy)
+}
+
+.leaderboard-ranking-panel summary {
+    padding:.85rem .4rem;
+    color:var(--color-navy);
+    font-weight:700
+}
+
+@media(max-width:800px) {
+    .leaderboard-board-layout {
+        grid-template-columns:minmax(0,1fr)
+    }
+}
+
+@media(max-width:480px) {
+    .leaderboard-podium-panel,.leaderboard-ranking-panel {
+        padding:.9rem
+    }
+    .leaderboard-podium-place {
+        font-size:.85rem
+    }
+    .leaderboard-standing-row .global-avatar-frame {
+        width:2rem;
+        flex:none
+    }
+}
+
+.leaderboard-ranking-panel {
+    background:#f2effe
+}
+
+.leaderboard-standing-row {
+    background:white;
+    border:1px solid var(--board-line);
+    border-radius:.75rem;
+    margin-block:.35rem;
+    padding:.6rem
+}
+
+.leaderboard-standing-row.is-selected {
+    border-color:#8479bd;
+    background:#e9e4fc
+}
+
+.leaderboard-ranking-panel {
+    background:white
+}
+
+.leaderboard-standing-row {
+    border:0;
+    border-bottom:1px solid var(--board-line);
+    border-radius:0
+}
+
+.leaderboard-standing-row.is-selected {
+    background:#e3f3fd
+}

@@ -1,0 +1,107 @@
+.global-avatar-frame {
+    display:inline-grid;
+    place-items:center;
+    width:2.7rem;
+    aspect-ratio:1;
+    border-radius:50%;
+    background:#efefff;
+    color:var(--color-navy);
+    font-weight:800;
+    border:2px solid #a8a8d8;
+}
+
+.global-rank-badge {
+    color:var(--color-navy);
+    font-size:.72rem;
+    font-weight:700;
+}
+
+.tier-buddy .global-avatar-frame {
+    border:3px solid var(--color-navy);
+}
+
+.tier-tutor .global-avatar-frame {
+    border:3px double var(--color-navy);
+    box-shadow:0 0 0 3px var(--color-amber);
+}
+
+.tier-scholar .global-avatar-frame {
+    border:3px solid transparent;
+    background:linear-gradient(white,white) padding-box,linear-gradient(120deg,#000098,#ffd700,#000098,#ffd700) border-box;
+    background-size:100%,230%;
+    animation:rank-shimmer 4s ease infinite alternate;
+    outline:1px solid var(--color-navy);
+}
+
+.tier-scholar .global-rank-badge {
+    background:var(--color-amber);
+    border-radius:10px;
+    padding:0 .4rem;
+}
+
+.global-verification-badge {
+    color:#06066c;
+    background:#fff5ba;
+    padding:.25rem .5rem;
+    border-radius:.45rem;
+}
+
+.global-promotion-dialog {
+    margin:auto;
+    border:2px solid var(--color-amber);
+    border-radius:1.3rem;
+    padding:2rem;
+    color:var(--color-navy);
+    max-width:min(90vw,26rem);
+}
+
+.global-promotion-dialog[open] .global-avatar-frame {
+    animation:rank-arrival .65s ease-out;
+}
+
+.global-promotion-dialog::backdrop {
+    background:#111139a8;
+}
+
+@keyframes rank-shimmer {
+    to {
+        background-position:0,100% 0;
+    }
+}
+
+@keyframes rank-arrival {
+    from {
+        transform:scale(.75);
+        opacity:.25;
+    }
+    to {
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .tier-scholar .global-avatar-frame,.global-promotion-dialog[open] .global-avatar-frame {
+        animation:none;
+    }
+}
+
+.global-rank-badge {
+    width:fit-content;
+    border-radius:1rem;
+    padding:.08rem .45rem;
+    background:#efedf9
+}
+
+.forum-rank-panel .global-rank-badge {
+    color:var(--color-navy)
+}
+
+.global-verification-badge {
+    border-radius:2rem
+}
+
+.global-promotion-dialog {
+    box-shadow:0 15px 65px #17145333;
+    background:linear-gradient(160deg,#efebff,white 75%)
+}

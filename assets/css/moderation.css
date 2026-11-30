@@ -1,0 +1,21 @@
+details summary {
+    cursor:pointer;
+    color:var(--color-navy);
+}
+
+.global-content-card>p:not(.global-post-meta) {
+    border-left:3px solid #b6a9db;
+    background:#f6f3fc;
+    padding:.75rem 1rem
+}
+
+.global-content-card details[open] {
+    border:1px solid var(--board-line);
+    border-radius:.7rem;
+    padding:.7rem
+}
+
+.global-content-card>p:not(.global-post-meta) {
+    background:#eef5fa;
+    border-color:#88b4cc
+}

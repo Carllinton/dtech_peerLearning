@@ -1,0 +1,43 @@
+.dashboard-metrics-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));
+    gap:1rem;
+}
+
+.dashboard-metrics-grid strong {
+    font-size:2.4rem;
+    color:var(--color-navy);
+}
+
+.dashboard-metrics-grid {
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));
+    margin-top:1.4rem
+}
+
+.dashboard-metrics-grid section {
+    align-content:start;
+    margin:0;
+    padding:1.3rem
+}
+
+.dashboard-metric-icon {
+    display:grid;
+    place-items:center;
+    background:var(--board-pill);
+    width:2.75rem;
+    height:2.75rem;
+    color:var(--color-navy);
+    border-radius:.85rem
+}
+
+.dashboard-metrics-grid section:first-child {
+    background:#dfdaf9
+}
+
+.dashboard-metrics-grid h2 {
+    font-size:.95rem
+}
+
+.dashboard-metrics-grid section:first-child {
+    background:#e5f3fc
+}

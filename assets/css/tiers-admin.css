@@ -1,0 +1,11 @@
+fieldset legend {
+    font-weight:700;
+    color:var(--color-navy);
+}
+
+fieldset.global-content-card legend {
+    background:var(--board-pill);
+    border:1px solid var(--board-line);
+    border-radius:2rem;
+    padding:.4rem .8rem
+}

@@ -1,0 +1,113 @@
+.staff-page-heading {
+    border-top: 3px solid var(--color-navy);
+    border-bottom: 1px solid var(--board-line);
+    background: white;
+    padding: clamp(1.1rem, 2.4vw, 2rem);
+    margin-bottom: 1.25rem;
+}
+
+.global-page-main .staff-page-heading h1 {
+    font-size: clamp(2rem, 3.8vw, 3.5rem);
+    letter-spacing: -.055em;
+    line-height: 1.06;
+    color: #171e2a;
+}
+
+.staff-page-heading p {
+    margin-top: .55rem;
+    color: #505d6a;
+}
+
+.staff-page-heading a {
+    text-decoration: none;
+}
+
+.dashboard-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 1rem;
+}
+
+.dashboard-metrics-grid section {
+    margin: 0;
+    align-content: start;
+}
+
+.dashboard-metric-icon {
+    color: var(--color-navy);
+}
+
+.dashboard-metrics-grid h2 {
+    font-size: 1.07rem;
+}
+
+.dashboard-metrics-grid strong {
+    font-size: 2rem;
+    color: var(--color-navy);
+}
+
+.global-page-main details.global-content-card {
+    display: block;
+    padding: 0;
+}
+
+details.global-content-card > summary {
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    color: #171e2a;
+}
+
+details.global-content-card[open] > summary {
+    border-bottom: 1px solid var(--board-line);
+}
+
+details.global-content-card > form {
+    margin: 1rem;
+}
+
+details.global-content-card .global-editor-form {
+    border: 0;
+    background: white;
+    padding: 0;
+}
+
+.global-content-card fieldset, fieldset.global-content-card {
+    min-width: 0;
+}
+
+fieldset.global-content-card legend {
+    color: var(--color-navy);
+    font-weight: 700;
+    padding-inline: .45rem;
+}
+
+[data-queue-list] {
+    background: white;
+    border-radius: .85rem;
+}
+
+[data-queue-list] article {
+    margin: 0;
+    border-radius: 0;
+}
+
+[data-queue-list] article:first-child {
+    border-radius: .85rem .85rem 0 0;
+}
+
+[data-queue-list] article:last-child {
+    border-radius: 0 0 .85rem .85rem;
+}
+
+[data-queue-list] article + article {
+    border-top: 0;
+}
+
+[data-queue-list] h2 a {
+    color: #171e2a;
+}
+
+.global-content-card details > summary {
+    cursor: pointer;
+    font-weight: 650;
+}
