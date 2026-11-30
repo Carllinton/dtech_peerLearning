@@ -47,7 +47,7 @@ try {
         // Individual unpredictable passwords. Authorized staff can reset them in the UI.
         db_exec('INSERT INTO users (username,password_hash,full_name,user_type,lrn,grade_level,created_at) VALUES (?,?,?,?,?,?,?)',
             'sssssis', [$u['username'], password_hash(bin2hex(random_bytes(32)), PASSWORD_BCRYPT),
-                $u['name'], $u['role'], $u['lrn'], $u['grade'], demo_date(15,8)]);
+                $u['name'], $u['role'], $u['lrn'], $u['grade'], demo_date(18,8)]);
         $uids[$u['id']] = $conn->insert_id;
     }
     foreach ($data['subjects'] as [$teacher,$subject]) {
